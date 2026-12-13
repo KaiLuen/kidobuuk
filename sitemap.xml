@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://kailuen.github.io/kidobuuk/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://kailuen.github.io/kidobuuk/zh/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kailuen.github.io/kidobuuk/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kailuen.github.io/kidobuuk/"/>
+  </url>
+  <url>
+    <loc>https://kailuen.github.io/kidobuuk/zh/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://kailuen.github.io/kidobuuk/zh/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kailuen.github.io/kidobuuk/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kailuen.github.io/kidobuuk/"/>
+  </url>
+  <url>
+    <loc>https://kailuen.github.io/kidobuuk/privacy.html</loc>
+  </url>
+</urlset>

@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KidoBuuk 兒童有聲繪本｜中英雙語有聲書・睡前故事 App</title>
+<meta name="description" content="KidoBuuk 是給 2～6 歲孩子的兒童有聲繪本 App：15 本生活繪本，中文、英文有聲書一鍵切換，還有單字卡和聽力小測驗。親子共讀、睡前故事都適合，無廣告、不需註冊。">
+<link rel="canonical" href="https://kailuen.github.io/kidobuuk/zh/">
+<link rel="alternate" hreflang="zh-Hant" href="https://kailuen.github.io/kidobuuk/zh/">
+<link rel="alternate" hreflang="en" href="https://kailuen.github.io/kidobuuk/">
+<link rel="alternate" hreflang="x-default" href="https://kailuen.github.io/kidobuuk/">
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<meta name="theme-color" content="#8fd3ff">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="KidoBuuk">
+<meta property="og:title" content="KidoBuuk 兒童有聲繪本｜中英雙語有聲書">
+<meta property="og:description" content="給 2～6 歲孩子的有聲繪本：中文、英文有聲書一鍵切換，聽故事、認單字、玩聽力小測驗。無廣告、不需註冊。">
+<meta property="og:url" content="https://kailuen.github.io/kidobuuk/zh/">
+<meta property="og:image" content="https://kailuen.github.io/kidobuuk/assets/og_zh.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6826579147">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MobileApplication",
+      "name": "KidoBuuk",
+      "alternateName": "KidoBuuk 兒童有聲繪本",
+      "url": "https://kailuen.github.io/kidobuuk/zh/",
+      "operatingSystem": "iOS, iPadOS, Android",
+      "applicationCategory": "EducationalApplication",
+      "genre": "兒童有聲繪本",
+      "description": "給 2～6 歲孩子的兒童有聲繪本 App：15 本生活繪本，中文、英文有聲書一鍵切換，還有單字卡和聽力小測驗。無廣告、不需註冊。",
+      "image": "https://kailuen.github.io/kidobuuk/assets/icon.png",
+      "screenshot": [
+        "https://kailuen.github.io/kidobuuk/assets/screens/zh/01_main.jpg",
+        "https://kailuen.github.io/kidobuuk/assets/screens/zh/02_intro.jpg",
+        "https://kailuen.github.io/kidobuuk/assets/screens/zh/03_play.jpg",
+        "https://kailuen.github.io/kidobuuk/assets/screens/zh/04_keywords.jpg",
+        "https://kailuen.github.io/kidobuuk/assets/screens/zh/05_test.jpg"
+      ],
+      "inLanguage": [
+        "zh-Hant",
+        "en"
+      ],
+      "audience": {
+        "@type": "PeopleAudience",
+        "suggestedMinAge": 2,
+        "suggestedMaxAge": 6
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "CityFun"
+      },
+      "installUrl": [
+        "https://apps.apple.com/app/id6826579147",
+        "https://play.google.com/store/apps/details?id=com.cityforfun.kidobuuk"
+      ],
+      "sameAs": [
+        "https://apps.apple.com/app/id6826579147",
+        "https://play.google.com/store/apps/details?id=com.cityforfun.kidobuuk"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "KidoBuuk 是什麼樣的有聲繪本？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "KidoBuuk 是給 2～6 歲孩子的兒童有聲繪本 App。每本繪本都有溫暖的配音一頁一頁念給孩子聽，孩子還不識字也能自己聽故事；讀完還有單字卡和聽力小測驗，幫孩子記住故事裡的東西。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "有聲書可以聽英文嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。每本繪本都能切換中文或英文配音，單字卡也有中英文發音，適合幼兒英文啟蒙和雙語親子共讀。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "適合當睡前故事嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "很適合。每頁一個場景、一兩句話，故事短、節奏溫和，睡前親子共讀剛剛好，也可以讓孩子自己聽。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "需要付費嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "App 下載免費，其中 3 本繪本可以免費閱讀；其他繪本以故事組合販售，買一次永久擁有，沒有訂閱。換手機或重新安裝後，按「恢復購買」就能找回。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "會蒐集孩子的個人資料嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不會。不需註冊帳號，不使用麥克風、相機或位置，也沒有廣告或追蹤工具。詳情請見隱私權政策。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "可以在哪些裝置上使用？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone、iPad 與 Android 手機、平板都可以使用，請到 App Store 或 Google Play 下載 KidoBuuk。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root {
+    --sky: #8fd3ff;
+    --sky-soft: #e6f6ff;
+    --sun: #ffd23f;
+    --sun-soft: #fff6cf;
+    --grass: #7cc95a;
+    --red: #f2555a;
+    --blue: #3b9cf0;
+    --text: #2b2440;
+    --muted: #6a6480;
+    --card: #ffffff;
+    --line: #f1e3a6;
+    --radius: 22px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    color: var(--text);
+    background: #fffdf5;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC",
+      "Noto Sans TC", "Microsoft JhengHei", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.7;
+    -webkit-text-size-adjust: 100%;
+  }
+  img { max-width: 100%; height: auto; display: block; }
+  a { color: var(--blue); }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 22px; }
+
+  /* ---------- top bar ---------- */
+  .top {
+    position: absolute; inset: 0 0 auto 0; z-index: 2;
+    display: flex; justify-content: flex-end; padding: 16px 22px;
+  }
+  .lang-switch { display: flex; gap: 6px; background: rgba(255,255,255,.75); padding: 4px; border-radius: 999px; }
+  .lang-switch a {
+    font-size: .88rem; padding: 4px 14px; border-radius: 999px;
+    color: var(--muted); text-decoration: none;
+  }
+  .lang-switch a[aria-current="page"] { background: var(--sun); color: var(--text); font-weight: 700; }
+
+  /* ---------- hero ---------- */
+  .hero {
+    position: relative; overflow: hidden;
+    background: linear-gradient(180deg, #8fd3ff 0%, #bfe7ff 62%, #dff3c9 62%, #c4e7a3 100%);
+    padding: 80px 0 0;
+  }
+  .hero .wrap { display: grid; grid-template-columns: 1.1fr .9fr; gap: 40px; align-items: end; }
+  .hero-text { padding-bottom: 80px; }
+  .app-id { display: flex; align-items: center; gap: 16px; margin-bottom: 22px; }
+  .app-id img { width: 84px; height: 84px; border-radius: 20px; box-shadow: 0 6px 18px rgba(30,60,120,.2); }
+  .app-id .name { font-size: 1.6rem; font-weight: 800; letter-spacing: .01em; line-height: 1.2; }
+  .app-id .by { font-size: .9rem; color: #3d5a80; }
+  h1 { font-size: clamp(2rem, 4.6vw, 3.1rem); line-height: 1.2; margin: 0 0 16px; letter-spacing: -.01em; }
+  .lead { font-size: 1.12rem; margin: 0 0 28px; color: #2f3d5c; max-width: 34em; }
+  .stores { display: flex; flex-wrap: wrap; gap: 12px; }
+  .store {
+    display: inline-flex; align-items: center; gap: 10px; text-decoration: none;
+    background: #1d1b26; color: #fff; padding: 10px 20px 10px 16px; border-radius: 14px;
+    box-shadow: 0 4px 0 rgba(0,0,0,.18); transition: transform .15s;
+  }
+  .store:hover { transform: translateY(-2px); }
+  .store svg { width: 26px; height: 26px; fill: currentColor; flex: none; }
+  .store small { display: block; font-size: .7rem; opacity: .8; line-height: 1.1; }
+  .store b { display: block; font-size: 1.08rem; line-height: 1.2; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; padding: 0; list-style: none; }
+  .chips li { background: rgba(255,255,255,.85); border-radius: 999px; padding: 4px 14px; font-size: .9rem; font-weight: 600; }
+  .hero-phone { justify-self: center; }
+  .phone {
+    width: 290px; border-radius: 40px; padding: 10px; background: #1d1b26;
+    box-shadow: 0 24px 50px rgba(20,40,80,.28);
+  }
+  .phone img { border-radius: 31px; }
+  .hero-phone .phone { margin-bottom: -60px; transform: rotate(3deg); }
+
+  /* ---------- sections ---------- */
+  section { padding: 96px 0 40px; }
+  .eyebrow { color: #d08a00; font-weight: 800; letter-spacing: .08em; font-size: .85rem; text-transform: uppercase; margin: 0 0 6px; }
+  h2 { font-size: clamp(1.6rem, 3.4vw, 2.2rem); line-height: 1.25; margin: 0 0 14px; }
+  .section-lead { color: var(--muted); max-width: 40em; margin: 0 0 36px; }
+
+  .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+  .step {
+    background: var(--card); border: 3px solid var(--sun); border-radius: var(--radius);
+    padding: 22px 20px; position: relative;
+  }
+  .step .num {
+    width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center;
+    font-weight: 800; color: #fff; margin-bottom: 12px; font-size: 1.1rem;
+  }
+  .step:nth-child(1) .num { background: var(--blue); }
+  .step:nth-child(2) .num { background: var(--red); }
+  .step:nth-child(3) .num { background: #f39a1e; }
+  .step:nth-child(4) .num { background: var(--grass); }
+  .step h3 { margin: 0 0 6px; font-size: 1.12rem; }
+  .step p { margin: 0; color: var(--muted); font-size: .96rem; }
+
+  /* screenshots */
+  .shots {
+    display: flex; gap: 18px; overflow-x: auto; scroll-snap-type: x mandatory;
+    padding: 6px 4px 26px; margin: 0 -4px;
+  }
+  .shots figure { margin: 0; flex: 0 0 188px; scroll-snap-align: start; text-align: center; }
+  .shots .phone { width: 188px; border-radius: 30px; padding: 7px; }
+  .shots .phone img { border-radius: 25px; }
+  .shots figcaption { margin-top: 12px; font-weight: 700; font-size: .95rem; }
+
+  /* stories */
+  .stories { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 20px; }
+  .story {
+    background: var(--card); border: 3px solid var(--sun); border-radius: var(--radius);
+    overflow: hidden; display: flex; flex-direction: column;
+  }
+  .story img { aspect-ratio: 1 / 1; object-fit: cover; width: 100%; }
+  .story .body { padding: 12px 14px 16px; }
+  .story h3 { margin: 0 0 6px; font-size: 1.02rem; line-height: 1.35; }
+  .story p {
+    margin: 0; color: var(--muted); font-size: .86rem; line-height: 1.55;
+    display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
+  }
+  .tag { display: inline-block; font-size: .75rem; font-weight: 700; border-radius: 999px; padding: 1px 10px; margin-bottom: 8px; }
+  .tag.free { background: #dff5d1; color: #2f7a17; }
+  .tag.pack { background: var(--sun-soft); color: #8a5a00; }
+  .more { text-align: center; color: var(--muted); margin-top: 26px; }
+
+  /* parents */
+  .parents { background: var(--sky-soft); margin-top: 60px; padding-bottom: 96px; }
+  .trust { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .trust div { background: #fff; border-radius: var(--radius); padding: 22px; }
+  .trust .icon { font-size: 1.8rem; line-height: 1; margin-bottom: 10px; }
+  .trust h3 { margin: 0 0 6px; font-size: 1.08rem; }
+  .trust p { margin: 0; color: var(--muted); font-size: .95rem; }
+  .note { margin-top: 28px; font-size: .95rem; color: var(--muted); }
+
+  /* faq */
+  .faq { max-width: 820px; }
+  .faq details { background: #fff; border: 3px solid var(--sun); border-radius: 18px; padding: 0 22px; margin-bottom: 14px; }
+  .faq summary { cursor: pointer; font-weight: 700; padding: 16px 0; list-style: none; position: relative; padding-right: 28px; }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::after { content: "+"; position: absolute; right: 0; top: 12px; font-size: 1.4rem; color: #d08a00; }
+  .faq details[open] summary::after { content: "–"; }
+  .faq details p { margin: 0 0 18px; color: var(--muted); }
+  .faq h3 { font: inherit; margin: 0; display: inline; }
+
+  /* cta + footer */
+  .cta { text-align: center; padding: 90px 0; }
+  .cta img { width: 110px; height: 110px; border-radius: 26px; margin: 0 auto 18px; box-shadow: 0 8px 22px rgba(30,60,120,.18); }
+  .cta .stores { justify-content: center; margin-top: 24px; }
+  footer { border-top: 2px solid var(--line); padding: 26px 0 40px; color: var(--muted); font-size: .9rem; }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; }
+  footer a { color: var(--muted); }
+
+  @media (max-width: 860px) {
+    .hero .wrap { grid-template-columns: 1fr; }
+    .hero-text { padding-bottom: 10px; }
+    .hero-phone .phone { width: 240px; margin-bottom: -40px; }
+    .steps { grid-template-columns: repeat(2, 1fr); }
+    .trust { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 480px) {
+    body { font-size: 16px; }
+    .steps { grid-template-columns: 1fr; }
+    .stories { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    .story .body { padding: 10px 10px 12px; }
+    .story p { display: none; }
+    .shots figure { flex-basis: 180px; }
+    .shots .phone { width: 180px; }
+  }
+</style>
+</head>
+<body>
+
+<nav class="top" aria-label="語言">
+  <div class="lang-switch">
+    <a href="../zh/" hreflang="zh-Hant" lang="zh-Hant" aria-current="page">中文</a>
+    <a href="../" hreflang="en" lang="en">English</a>
+  </div>
+</nav>
+
+<!-- ============ Hero ============ -->
+<header class="hero">
+  <div class="wrap">
+    <div class="hero-text">
+      <div class="app-id">
+        <img src="../assets/icon.png" alt="KidoBuuk 兒童有聲繪本 App 圖示" width="84" height="84">
+        <div>
+          <div class="name">KidoBuuk</div>
+          <div class="by">中英雙語有聲書 App</div>
+        </div>
+      </div>
+      <h1>會說故事的<br>兒童有聲繪本</h1>
+      <p class="lead">KidoBuuk 是給 2～6 歲孩子的中英雙語有聲書。15 本孩子熟悉的生活繪本，可以切換中文或英文配音，聽繪本、認單字、玩聽力小測驗，在故事裡自然認識身邊的東西。</p>
+      <div class="stores"><a class="store" href="https://apps.apple.com/app/id6826579147" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.97-3.46-1.07-1.57-2.74-1.78-3.33-1.8-1.42-.14-2.77.83-3.49.83-.72 0-1.83-.81-3.01-.79-1.55.02-2.98.9-3.78 2.29-1.61 2.8-.41 6.94 1.16 9.21.77 1.11 1.68 2.36 2.88 2.31 1.16-.05 1.6-.75 3-.75s1.79.75 3.01.73c1.25-.02 2.04-1.13 2.8-2.25.88-1.29 1.24-2.54 1.26-2.6-.03-.01-2.42-.93-2.47-3.71zM14.07 5.85c.64-.77 1.07-1.85.95-2.92-.92.04-2.03.61-2.69 1.38-.59.68-1.11 1.77-.97 2.82 1.02.08 2.07-.52 2.71-1.28z"/></svg><span><small>在 App Store 下載</small><b>App Store</b></span></a><a class="store" href="https://play.google.com/store/apps/details?id=com.cityforfun.kidobuuk" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 2.2c-.3.3-.4.7-.4 1.2v17.2c0 .5.1.9.4 1.2l9.6-9.8L3.6 2.2zm10.9 8.5 2.8-2.9L5.4 1.1c-.4-.2-.8-.3-1.1-.2l10.2 9.8zm0 2.6L4.3 23.1c.3.1.7 0 1.1-.2l11.9-6.7-2.8-2.9zm6.2-3.3-2.7-1.5-3.1 3.2 3.1 3.2 2.7-1.5c.9-.5.9-1.9 0-2.4z"/></svg><span><small>在 Google Play 下載</small><b>Google Play</b></span></a></div>
+      <ul class="chips">
+        <li>2～6 歲</li>
+        <li>中文／英文有聲書</li>
+        <li>無廣告</li>
+        <li>不需註冊</li>
+      </ul>
+    </div>
+    <div class="hero-phone">
+      <div class="phone">
+        <img src="../assets/screens/zh/01_main.jpg" alt="KidoBuuk 繪本書架畫面" width="598" height="1300">
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- ============ How it works ============ -->
+<section id="how">
+  <div class="wrap">
+    <p class="eyebrow">怎麼玩</p>
+    <h2>聽繪本 → 認單字 → 小測驗</h2>
+    <p class="section-lead">每頁一個場景、一兩句話，節奏輕鬆，剛好符合幼兒的專注時間。</p>
+    <div class="steps">
+      <div class="step">
+        <div class="num">1</div>
+        <h3>一按播放，繪本念給你聽</h3>
+        <p>溫暖的配音陪孩子一頁一頁讀，就像一本會說故事的有聲書，孩子還不識字也能自己聽。</p>
+      </div>
+      <div class="step">
+        <div class="num">2</div>
+        <h3>中英有聲書一鍵切換</h3>
+        <p>同一本繪本可以聽中文，也可以聽英文，親子共讀、幼兒英文啟蒙都適合。</p>
+      </div>
+      <div class="step">
+        <div class="num">3</div>
+        <h3>認識單字卡</h3>
+        <p>每本繪本約 8～10 個生活單字，點一下就能聽發音，是孩子的第一套認知字卡。</p>
+      </div>
+      <div class="step">
+        <div class="num">4</div>
+        <h3>聽聽看，選一選</h3>
+        <p>看圖片、聽發音，選出正確答案，邊玩邊複習，記得更牢。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Screenshots ============ -->
+<section id="screens">
+  <div class="wrap">
+    <p class="eyebrow">App 畫面</p>
+    <h2>簡單好按，孩子自己也會用</h2>
+    <div class="shots">
+      <figure>
+        <div class="phone"><img src="../assets/screens/zh/01_main.jpg" alt="KidoBuuk 繪本書架畫面" width="598" height="1300" loading="lazy"></div>
+        <figcaption>繪本書架</figcaption>
+      </figure>
+      <figure>
+        <div class="phone"><img src="../assets/screens/zh/02_intro.jpg" alt="KidoBuuk 繪本介紹畫面" width="598" height="1300" loading="lazy"></div>
+        <figcaption>繪本介紹</figcaption>
+      </figure>
+      <figure>
+        <div class="phone"><img src="../assets/screens/zh/03_play.jpg" alt="KidoBuuk 一按播放畫面" width="598" height="1300" loading="lazy"></div>
+        <figcaption>一按播放</figcaption>
+      </figure>
+      <figure>
+        <div class="phone"><img src="../assets/screens/zh/04_keywords.jpg" alt="KidoBuuk 單字卡畫面" width="598" height="1300" loading="lazy"></div>
+        <figcaption>單字卡</figcaption>
+      </figure>
+      <figure>
+        <div class="phone"><img src="../assets/screens/zh/05_test.jpg" alt="KidoBuuk 聽力小測驗畫面" width="598" height="1300" loading="lazy"></div>
+        <figcaption>聽力小測驗</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Stories ============ -->
+<section id="stories">
+  <div class="wrap">
+    <p class="eyebrow">繪本書架</p>
+    <h2>15 本生活有聲繪本</h2>
+    <p class="section-lead">每本繪本都是「遇到問題 → 解決 → 開心結束」的簡單結構，陪孩子認識生活，也學會面對日常情境。3 本繪本免費閱讀，其他故事組合買一次永久擁有。</p>
+    <div class="stories">
+      <article class="story">
+        <img src="../assets/covers/fire_cover.jpg" alt="「火災」繪本封面" width="420" height="420" loading="lazy">
+        <div class="body">
+          <span class="tag free">免費</span>
+          <h3>火災</h3>
+          <p>小鎮上的房子冒煙起火了！阿姨趕快打 119，消防車和救護車嗚咿嗚咿開過來，消防員戴上頭盔、把水管接上消防栓，一起把火撲滅。</p>
+        </div>
+      </article>
+      <article class="story">
+        <img src="../assets/covers/bear_doctor_cover.jpg" alt="「小熊去看醫生」繪本封面" width="420" height="420" loading="lazy">
+        <div class="body">
+          <span class="tag free">免費</span>
+          <h3>小熊去看醫生</h3>
+          <p>小熊覺得頭好燙，媽媽用體溫計一量，發燒了！媽媽開汽車帶小熊到醫院，護士幫他量身高體重，醫生用聽診器聽聽心跳，再給小熊藥、貼上 OK繃。回家躺在床上好好休息，隔天又能開心出去玩囉！</p>
+        </div>
+      </article>
+      <article class="story">
+        <img src="../assets/covers/snow_day_cover.jpg" alt="「下雪了」繪本封面" width="420" height="420" loading="lazy">
+        <div class="body">
+          <span class="tag free">免費</span>
+          <h3>下雪了</h3>
+          <p>早上拉開窗簾，外面白白的，下雪了！小狐狸穿上厚厚的外套、戴上手套、圍上長長的圍巾，和爸爸一起堆雪人，用紅蘿蔔當鼻子，再坐上雪橇咻～滑下山坡。小手冰冰了就回家，坐在暖暖的壁爐旁喝一杯熱可可。晚安，雪人！明天再一起玩！</p>
+        </div>
+      </article>
+      <article class="story">
+        <img src="../assets/covers/supermarket_cover.jpg" alt="「一起去超市」繪本封面" width="420" height="420" loading="lazy">
+        <div class="body">
+          <span class="tag pack">故事組合 1</span>
+          <h3>一起去超市</h3>
+          <p>冰箱空空的，媽媽畫好購物清單，小美推著購物車一起去超市！水果區買蘋果和香蕉，冷藏區拿牛奶和雞蛋，再挑一條香噴噴的麵包，最後到收銀台結帳、把東西放進袋子裡。回家把冰箱裝得滿滿的，晚餐好豐盛！</p>
+        </div>
+      </article>
+      <article class="story">
+        <img src="../assets/covers/farm_morning_cover.jpg" alt="「農場的早晨」繪本封面" width="420" height="420" loading="lazy">
+        <div class="body">
+          <span class="tag pack">故事組合 1</span>
+          <h3>農場的早晨</h3>
+          <p>太陽公公出來了，公雞喔喔喔叫大家起床！農夫伯伯幫牛擠牛奶，在稻草窩裡撿雞下的蛋，看豬在泥巴裡滾來滾去、羊在草地上吃青草，再開著拖拉機噗噗噗去田裡工作。天黑了，動物們排好隊回到穀倉，大家晚安！</p>
+        </div>
+      </article>
+      <article class="story">
+        <img src="../assets/covers/raining_day_cover.jpg" alt="「下雨天」繪本封面" width="420" height="420" loading="lazy">
+        <div class="body">
+          <span class="tag pack">故事組合 1</span>
+          <h3>下雨天</h3>
+          <p>天空飄來好多烏雲，閃電一閃、轟隆隆打雷了！媽媽抱抱小明就不怕了。滴答滴答下雨囉，小明穿上雨衣和雨鞋、撐起雨傘去上學，路上踩水坑噗通噗通好好玩。雨停了，太陽公公出來，天上還出現一道漂亮的彩虹！</p>
+        </div>
+      </article>
+      <article class="story">
+        <img src="../assets/covers/zoo_cover.jpg" alt="「動物園大冒險」繪本封面" width="420" height="420" loading="lazy">
+        <div class="body">
+          <span class="tag pack">故事組合 2</span>
+          <h3>動物園大冒險</h3>
+          <p>小安和爸爸媽媽拿著門票去動物園！長頸鹿伸長脖子吃高高的樹葉，大象用長鼻子噴水，獅子吼～一聲好威風，猴子在樹上盪來盪去吃香蕉，企鵝搖搖擺擺噗通跳進水裡。回家路上，小安說：「我最喜歡大象！」</p>
+        </div>
+      </article>
+      <article class="story">
+        <img src="../assets/covers/clean_face_cover.jpg" alt="「刷牙洗澡好乾淨」繪本封面" width="420" height="420" loading="lazy">
+        <div class="body">
+          <span class="tag pack">故事組合 2</span>
+          <h3>刷牙洗澡好乾淨</h3>
+          <p>小兔玩了一整天，全身髒兮兮！媽媽打開水龍頭，嘩啦啦放滿浴缸，小兔用肥皂搓出好多泡泡，再用毛巾擦乾、穿上星星睡衣。接著拿起牙刷擠上一點點牙膏，刷刷刷、用杯子漱漱口，咕嚕咕嚕～呸！香香乾淨，抱著娃娃睡覺囉！</p>
+        </div>
+      </article>
+      <article class="story">
+        <img src="../assets/covers/traffic_safety_cover.jpg" alt="「過馬路要小心」繪本封面" width="420" height="420" loading="lazy">
+        <div class="body">
+          <span class="tag pack">故事組合 2</span>
+          <h3>過馬路要小心</h3>
+          <p>小狗和爸爸手牽手要去公園！馬路上有汽車、公車和噗噗噗的機車。看到紅綠燈亮紅燈，要停下來等一等；綠燈亮了，左看看、右看看，走在白白的斑馬線上。警察叔叔指揮交通，小狗安全走到人行道上，爸爸誇他：「你過馬路好小心，真棒！」</p>
+        </div>
+      </article>
+      <article class="story">
+        <img src="../assets/covers/lost_police_help_cover.jpg" alt="「迷路了，警察來幫忙」繪本封面" width="420" height="420" loading="lazy">
+        <div class="body">
+          <span class="tag pack">故事組合 3</span>
+          <h3>迷路了，警察來幫忙</h3>
+          <p>小兔和媽媽去公園放風箏，風箏飛走了，小兔追呀追，回頭一看——媽媽不見了！小兔記得要站在原地不要亂跑。警車停下來，警察叔叔看看背包上的名牌，用對講機聯絡大家，再帶小兔到警察局等媽媽。媽媽來了！警察叔叔還送小兔一個金色的徽章。</p>
+        </div>
+      </article>
+      <article class="story">
+        <img src="../assets/covers/garbage_truck_cover.jpg" alt="「垃圾車來了」繪本封面" width="420" height="420" loading="lazy">
+        <div class="body">
+          <span class="tag pack">故事組合 3</span>
+          <h3>垃圾車來了</h3>
+          <p>吃完晚餐，垃圾桶滿出來了！小豬是爸爸的小幫手，把垃圾袋綁好，再把寶特瓶和紙箱放進回收箱。叮叮咚咚～音樂響了，垃圾車來了！清潔隊員阿姨幫忙把垃圾丟上車，後面的回收車把瓶子和紙箱載走。家裡和街道都乾乾淨淨，謝謝清潔隊員！</p>
+        </div>
+      </article>
+      <article class="story">
+        <img src="../assets/covers/sea_day_cover.jpg" alt="「海邊玩沙」繪本封面" width="420" height="420" loading="lazy">
+        <div class="body">
+          <span class="tag pack">故事組合 3</span>
+          <h3>海邊玩沙</h3>
+          <p>夏天到了，小浣熊和爸爸媽媽一起去海邊！擦上防曬乳、戴上太陽眼鏡，用鏟子和水桶堆出大大的沙堡，在沙灘上撿到亮晶晶的貝殼，看紅紅的螃蟹橫著走路，遠遠的海上還有一艘船嘟嘟開過去。太陽下山了，今天好開心！</p>
+        </div>
+      </article>
+      <article class="story">
+        <img src="../assets/covers/morning_breakfast_cover.jpg" alt="「早安！吃早餐」繪本封面" width="420" height="420" loading="lazy">
+        <div class="body">
+          <span class="tag pack">故事組合 4</span>
+          <h3>早安！吃早餐</h3>
+          <p>鈴鈴鈴～鬧鐘響了，小雞起床囉！爸爸用平底鍋煎出香香的荷包蛋，媽媽把吐司放進烤麵包機，叮！吐司跳起來了。小雞自己倒一杯柳橙汁，拿起湯匙吃碗裡的玉米片，吃得飽飽的，揹上書包準備去上學！</p>
+        </div>
+      </article>
+      <article class="story">
+        <img src="../assets/covers/go_school_cover.jpg" alt="「上學去」繪本封面" width="420" height="420" loading="lazy">
+        <div class="body">
+          <span class="tag pack">故事組合 4</span>
+          <h3>上學去</h3>
+          <p>今天是小雞第一天上幼兒園，有一點點緊張。揹上書包、坐上黃色的娃娃車，羊老師在門口笑咪咪說早安。小雞用蠟筆在圖畫紙上畫畫，到操場溜滑梯、盪鞦韆，午睡蓋上軟軟的棉被。放學媽媽真的來接了，小雞說：「明天還要來上學！」</p>
+        </div>
+      </article>
+      <article class="story">
+        <img src="../assets/covers/sea_adventure_cover.jpg" alt="「海底大探險」繪本封面" width="420" height="420" loading="lazy">
+        <div class="body">
+          <span class="tag pack">故事組合 4</span>
+          <h3>海底大探險</h3>
+          <p>小海龜第一次自己游進大海，要去沉船旁邊找奶奶！一大群小魚幫他加油，章魚伸出八隻腳指路，遇到會螫人的水母要小心繞過去。游累了，大鯨魚載他一程，還看到漂亮的珊瑚和五隻手的海星。終於找到奶奶了，小海龜好勇敢！</p>
+        </div>
+      </article>
+    </div>
+    <p class="more">更多繪本陸續新增中！</p>
+  </div>
+</section>
+
+<!-- ============ Parents ============ -->
+<section id="parents" class="parents">
+  <div class="wrap">
+    <p class="eyebrow">給家長</p>
+    <h2>安心交給孩子的有聲書</h2>
+    <p class="section-lead">適合在家親子共讀、睡前說故事、外出等待時，或讓孩子自己聽故事。</p>
+    <div class="trust">
+      <div>
+        <div class="icon" aria-hidden="true">🚫</div>
+        <h3>沒有廣告</h3>
+        <p>沒有廣告、沒有追蹤或分析工具，孩子可以專心看繪本。</p>
+      </div>
+      <div>
+        <div class="icon" aria-hidden="true">🔒</div>
+        <h3>家長驗證</h3>
+        <p>購買、設定與離開 App 的功能前都有家長驗證，避免孩子誤觸。</p>
+      </div>
+      <div>
+        <div class="icon" aria-hidden="true">🙈</div>
+        <h3>不需註冊</h3>
+        <p>不用帳號、不蒐集個人資料，不使用麥克風、相機或位置。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section id="faq">
+  <div class="wrap faq">
+    <p class="eyebrow">FAQ</p>
+    <h2>常見問題</h2>
+    <details open>
+      <summary><h3>KidoBuuk 是什麼樣的有聲繪本？</h3></summary>
+      <p>KidoBuuk 是給 2～6 歲孩子的兒童有聲繪本 App。每本繪本都有溫暖的配音一頁一頁念給孩子聽，孩子還不識字也能自己聽故事；讀完還有單字卡和聽力小測驗，幫孩子記住故事裡的東西。</p>
+    </details>
+    <details>
+      <summary><h3>有聲書可以聽英文嗎？</h3></summary>
+      <p>可以。每本繪本都能切換中文或英文配音，單字卡也有中英文發音，適合幼兒英文啟蒙和雙語親子共讀。</p>
+    </details>
+    <details>
+      <summary><h3>適合當睡前故事嗎？</h3></summary>
+      <p>很適合。每頁一個場景、一兩句話，故事短、節奏溫和，睡前親子共讀剛剛好，也可以讓孩子自己聽。</p>
+    </details>
+    <details>
+      <summary><h3>需要付費嗎？</h3></summary>
+      <p>App 下載免費，其中 3 本繪本可以免費閱讀；其他繪本以故事組合販售，買一次永久擁有，沒有訂閱。換手機或重新安裝後，按「恢復購買」就能找回。</p>
+    </details>
+    <details>
+      <summary><h3>會蒐集孩子的個人資料嗎？</h3></summary>
+      <p>不會。不需註冊帳號，不使用麥克風、相機或位置，也沒有廣告或追蹤工具。詳情請見<a href="../privacy.html">隱私權政策</a>。</p>
+    </details>
+    <details>
+      <summary><h3>可以在哪些裝置上使用？</h3></summary>
+      <p>iPhone、iPad 與 Android 手機、平板都可以使用，請到 App Store 或 Google Play 下載 KidoBuuk。</p>
+    </details>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="cta">
+  <div class="wrap">
+    <img src="../assets/icon.png" alt="" width="110" height="110">
+    <h2>陪孩子從一本本繪本開始，認識這個世界</h2>
+    <div class="stores"><a class="store" href="https://apps.apple.com/app/id6826579147" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.97-3.46-1.07-1.57-2.74-1.78-3.33-1.8-1.42-.14-2.77.83-3.49.83-.72 0-1.83-.81-3.01-.79-1.55.02-2.98.9-3.78 2.29-1.61 2.8-.41 6.94 1.16 9.21.77 1.11 1.68 2.36 2.88 2.31 1.16-.05 1.6-.75 3-.75s1.79.75 3.01.73c1.25-.02 2.04-1.13 2.8-2.25.88-1.29 1.24-2.54 1.26-2.6-.03-.01-2.42-.93-2.47-3.71zM14.07 5.85c.64-.77 1.07-1.85.95-2.92-.92.04-2.03.61-2.69 1.38-.59.68-1.11 1.77-.97 2.82 1.02.08 2.07-.52 2.71-1.28z"/></svg><span><small>在 App Store 下載</small><b>App Store</b></span></a><a class="store" href="https://play.google.com/store/apps/details?id=com.cityforfun.kidobuuk" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 2.2c-.3.3-.4.7-.4 1.2v17.2c0 .5.1.9.4 1.2l9.6-9.8L3.6 2.2zm10.9 8.5 2.8-2.9L5.4 1.1c-.4-.2-.8-.3-1.1-.2l10.2 9.8zm0 2.6L4.3 23.1c.3.1.7 0 1.1-.2l11.9-6.7-2.8-2.9zm6.2-3.3-2.7-1.5-3.1 3.2 3.1 3.2 2.7-1.5c.9-.5.9-1.9 0-2.4z"/></svg><span><small>在 Google Play 下載</small><b>Google Play</b></span></a></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 CityFun · KidoBuuk</span>
+    <span>
+      <a href="../privacy.html">隱私權政策</a>
+      &nbsp;·&nbsp;
+      <a href="mailto:stonegray1@gmail.com">聯絡我們</a>
+    </span>
+  </div>
+</footer>
+</body>
+</html>
