@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KidoBuuk 兒童有聲繪本：中英雙語故事 | Kids Audio Storybook</title>
+<meta name="description" content="KidoBuuk 是給 2～6 歲孩子的中英雙語有聲繪本 App：15 個生活故事，可切換中文或英文配音，聽故事、認單字、玩聽力小測驗。無廣告、不需註冊。Bilingual (English / Chinese) audio picture books for ages 2–6.">
+<link rel="canonical" href="https://kailuen.github.io/kidobuuk/">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="theme-color" content="#8fd3ff">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="KidoBuuk">
+<meta property="og:title" content="KidoBuuk 兒童有聲繪本：中英雙語故事">
+<meta property="og:description" content="給 2～6 歲孩子的中英雙語有聲繪本：聽故事、認單字、玩聽力小測驗。無廣告、不需註冊。">
+<meta property="og:url" content="https://kailuen.github.io/kidobuuk/">
+<meta property="og:image" content="https://kailuen.github.io/kidobuuk/assets/og.jpg">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="apple-itunes-app" content="app-id=6826579147">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "KidoBuuk",
+  "alternateName": "KidoBuuk 兒童有聲繪本",
+  "operatingSystem": "iOS, Android",
+  "applicationCategory": "EducationalApplication",
+  "description": "Bilingual (English / Chinese) audio picture books for children aged 2–6, with word cards and listening quizzes. No ads, no account needed.",
+  "image": "https://kailuen.github.io/kidobuuk/assets/icon.png",
+  "inLanguage": ["zh-Hant", "en"],
+  "audience": {"@type": "PeopleAudience", "suggestedMinAge": 2, "suggestedMaxAge": 6},
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+  "author": {"@type": "Organization", "name": "CityFun"},
+  "sameAs": [
+    "https://apps.apple.com/app/id6826579147",
+    "https://play.google.com/store/apps/details?id=com.cityforfun.kidobuuk"
+  ]
+}
+</script>
+<style>
+  :root {
+    --sky: #8fd3ff;
+    --sky-soft: #e6f6ff;
+    --sun: #ffd23f;
+    --sun-soft: #fff6cf;
+    --grass: #7cc95a;
+    --red: #f2555a;
+    --blue: #3b9cf0;
+    --text: #2b2440;
+    --muted: #6a6480;
+    --card: #ffffff;
+    --line: #f1e3a6;
+    --radius: 22px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    color: var(--text);
+    background: #fffdf5;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC",
+      "Noto Sans TC", "Microsoft JhengHei", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.7;
+    -webkit-text-size-adjust: 100%;
+  }
+  html[data-lang="zh"] [lang="en"],
+  html[data-lang="en"] [lang="zh-Hant"] { display: none !important; }
+  img { max-width: 100%; height: auto; display: block; }
+  a { color: var(--blue); }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 22px; }
+
+  /* ---------- top bar ---------- */
+  .top {
+    position: absolute; inset: 0 0 auto 0; z-index: 2;
+    display: flex; justify-content: flex-end; padding: 16px 22px;
+  }
+  .lang-switch { display: flex; gap: 6px; background: rgba(255,255,255,.75); padding: 4px; border-radius: 999px; }
+  .lang-switch button {
+    font: inherit; font-size: .88rem; padding: 4px 14px; border: 0; border-radius: 999px;
+    background: transparent; color: var(--muted); cursor: pointer;
+  }
+  .lang-switch button[aria-pressed="true"] { background: var(--sun); color: var(--text); font-weight: 700; }
+
+  /* ---------- hero ---------- */
+  .hero {
+    position: relative; overflow: hidden;
+    background: linear-gradient(180deg, #8fd3ff 0%, #bfe7ff 62%, #dff3c9 62%, #c4e7a3 100%);
+    padding: 80px 0 0;
+  }
+  .hero .wrap { display: grid; grid-template-columns: 1.1fr .9fr; gap: 40px; align-items: end; }
+  .hero-text { padding-bottom: 80px; }
+  .app-id { display: flex; align-items: center; gap: 16px; margin-bottom: 22px; }
+  .app-id img { width: 84px; height: 84px; border-radius: 20px; box-shadow: 0 6px 18px rgba(30,60,120,.2); }
+  .app-id .name { font-size: 1.6rem; font-weight: 800; letter-spacing: .01em; line-height: 1.2; }
+  .app-id .by { font-size: .9rem; color: #3d5a80; }
+  h1 { font-size: clamp(2rem, 4.6vw, 3.1rem); line-height: 1.2; margin: 0 0 16px; letter-spacing: -.01em; }
+  .lead { font-size: 1.12rem; margin: 0 0 28px; color: #2f3d5c; max-width: 34em; }
+  .stores { display: flex; flex-wrap: wrap; gap: 12px; }
+  .store {
+    display: inline-flex; align-items: center; gap: 10px; text-decoration: none;
+    background: #1d1b26; color: #fff; padding: 10px 20px 10px 16px; border-radius: 14px;
+    box-shadow: 0 4px 0 rgba(0,0,0,.18); transition: transform .15s;
+  }
+  .store:hover { transform: translateY(-2px); }
+  .store svg { width: 26px; height: 26px; fill: currentColor; flex: none; }
+  .store small { display: block; font-size: .7rem; opacity: .8; line-height: 1.1; }
+  .store b { display: block; font-size: 1.08rem; line-height: 1.2; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; padding: 0; list-style: none; }
+  .chips li { background: rgba(255,255,255,.85); border-radius: 999px; padding: 4px 14px; font-size: .9rem; font-weight: 600; }
+  .hero-phone { justify-self: center; }
+  .phone {
+    width: 290px; border-radius: 40px; padding: 10px; background: #1d1b26;
+    box-shadow: 0 24px 50px rgba(20,40,80,.28);
+  }
+  .phone img { border-radius: 31px; }
+  .hero-phone .phone { margin-bottom: -60px; transform: rotate(3deg); }
+
+  /* ---------- sections ---------- */
+  section { padding: 96px 0 40px; }
+  .eyebrow { color: #d08a00; font-weight: 800; letter-spacing: .08em; font-size: .85rem; text-transform: uppercase; margin: 0 0 6px; }
+  h2 { font-size: clamp(1.6rem, 3.4vw, 2.2rem); line-height: 1.25; margin: 0 0 14px; }
+  .section-lead { color: var(--muted); max-width: 40em; margin: 0 0 36px; }
+
+  .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+  .step {
+    background: var(--card); border: 3px solid var(--sun); border-radius: var(--radius);
+    padding: 22px 20px; position: relative;
+  }
+  .step .num {
+    width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center;
+    font-weight: 800; color: #fff; margin-bottom: 12px; font-size: 1.1rem;
+  }
+  .step:nth-child(1) .num { background: var(--blue); }
+  .step:nth-child(2) .num { background: var(--red); }
+  .step:nth-child(3) .num { background: #f39a1e; }
+  .step:nth-child(4) .num { background: var(--grass); }
+  .step h3 { margin: 0 0 6px; font-size: 1.12rem; }
+  .step p { margin: 0; color: var(--muted); font-size: .96rem; }
+
+  /* screenshots */
+  .shots {
+    display: flex; gap: 18px; overflow-x: auto; scroll-snap-type: x mandatory;
+    padding: 6px 4px 26px; margin: 0 -4px;
+  }
+  .shots figure { margin: 0; flex: 0 0 188px; scroll-snap-align: start; text-align: center; }
+  .shots .phone { width: 188px; border-radius: 30px; padding: 7px; }
+  .shots .phone img { border-radius: 25px; }
+  .shots figcaption { margin-top: 12px; font-weight: 700; font-size: .95rem; }
+
+  /* stories */
+  .stories { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 20px; }
+  .story {
+    background: var(--card); border: 3px solid var(--sun); border-radius: var(--radius);
+    overflow: hidden; display: flex; flex-direction: column;
+  }
+  .story img { aspect-ratio: 1 / 1; object-fit: cover; width: 100%; }
+  .story .body { padding: 12px 14px 16px; }
+  .story h3 { margin: 0 0 6px; font-size: 1.02rem; line-height: 1.35; }
+  .story p {
+    margin: 0; color: var(--muted); font-size: .86rem; line-height: 1.55;
+    display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
+  }
+  .tag { display: inline-block; font-size: .75rem; font-weight: 700; border-radius: 999px; padding: 1px 10px; margin-bottom: 8px; }
+  .tag.free { background: #dff5d1; color: #2f7a17; }
+  .tag.pack { background: var(--sun-soft); color: #8a5a00; }
+  .more { text-align: center; color: var(--muted); margin-top: 26px; }
+
+  /* parents */
+  .parents { background: var(--sky-soft); margin-top: 60px; padding-bottom: 96px; }
+  .trust { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .trust div { background: #fff; border-radius: var(--radius); padding: 22px; }
+  .trust .icon { font-size: 1.8rem; line-height: 1; margin-bottom: 10px; }
+  .trust h3 { margin: 0 0 6px; font-size: 1.08rem; }
+  .trust p { margin: 0; color: var(--muted); font-size: .95rem; }
+  .note { margin-top: 28px; font-size: .95rem; color: var(--muted); }
+
+  /* cta + footer */
+  .cta { text-align: center; padding: 90px 0; }
+  .cta img { width: 110px; height: 110px; border-radius: 26px; margin: 0 auto 18px; box-shadow: 0 8px 22px rgba(30,60,120,.18); }
+  .cta .stores { justify-content: center; margin-top: 24px; }
+  footer { border-top: 2px solid var(--line); padding: 26px 0 40px; color: var(--muted); font-size: .9rem; }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; }
+  footer a { color: var(--muted); }
+
+  @media (max-width: 860px) {
+    .hero .wrap { grid-template-columns: 1fr; }
+    .hero-text { padding-bottom: 10px; }
+    .hero-phone .phone { width: 240px; margin-bottom: -40px; }
+    .steps { grid-template-columns: repeat(2, 1fr); }
+    .trust { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 480px) {
+    body { font-size: 16px; }
+    .steps { grid-template-columns: 1fr; }
+    .stories { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    .story .body { padding: 10px 10px 12px; }
+    .story p { display: none; }
+    .shots figure { flex-basis: 180px; }
+    .shots .phone { width: 180px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="top">
+  <div class="lang-switch" role="group" aria-label="Language">
+    <button type="button" data-lang="zh" aria-pressed="true">中文</button>
+    <button type="button" data-lang="en" aria-pressed="false">English</button>
+  </div>
+</div>
+
+<!-- ============ Hero ============ -->
+<header class="hero">
+  <div class="wrap">
+    <div class="hero-text">
+      <div class="app-id">
+        <img src="assets/icon.png" alt="KidoBuuk App icon" width="84" height="84">
+        <div>
+          <div class="name">KidoBuuk</div>
+          <div class="by"><span lang="zh-Hant">兒童有聲繪本</span><span lang="en">Kids Audio Storybook</span></div>
+        </div>
+      </div>
+      <h1>
+        <span lang="zh-Hant">會說故事的<br>中英雙語繪本</span>
+        <span lang="en">Picture books that<br>read themselves aloud</span>
+      </h1>
+      <p class="lead">
+        <span lang="zh-Hant">給 2～6 歲孩子的有聲繪本。15 個孩子熟悉的生活故事，可以切換中文或英文配音，聽故事、認單字、玩聽力小測驗，在故事裡自然認識身邊的東西。</span>
+        <span lang="en">Audio picture books for children aged 2–6. 15 stories about everyday life, narrated in English or Chinese. Kids listen to the story, learn the words, then play a quick listening quiz.</span>
+      </p>
+      <div class="stores"><a class="store" href="https://apps.apple.com/app/id6826579147" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.97-3.46-1.07-1.57-2.74-1.78-3.33-1.8-1.42-.14-2.77.83-3.49.83-.72 0-1.83-.81-3.01-.79-1.55.02-2.98.9-3.78 2.29-1.61 2.8-.41 6.94 1.16 9.21.77 1.11 1.68 2.36 2.88 2.31 1.16-.05 1.6-.75 3-.75s1.79.75 3.01.73c1.25-.02 2.04-1.13 2.8-2.25.88-1.29 1.24-2.54 1.26-2.6-.03-.01-2.42-.93-2.47-3.71zM14.07 5.85c.64-.77 1.07-1.85.95-2.92-.92.04-2.03.61-2.69 1.38-.59.68-1.11 1.77-.97 2.82 1.02.08 2.07-.52 2.71-1.28z"/></svg><span><small lang="zh-Hant">在 App Store 下載</small><small lang="en">Download on the</small><b>App Store</b></span></a><a class="store" href="https://play.google.com/store/apps/details?id=com.cityforfun.kidobuuk" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 2.2c-.3.3-.4.7-.4 1.2v17.2c0 .5.1.9.4 1.2l9.6-9.8L3.6 2.2zm10.9 8.5 2.8-2.9L5.4 1.1c-.4-.2-.8-.3-1.1-.2l10.2 9.8zm0 2.6L4.3 23.1c.3.1.7 0 1.1-.2l11.9-6.7-2.8-2.9zm6.2-3.3-2.7-1.5-3.1 3.2 3.1 3.2 2.7-1.5c.9-.5.9-1.9 0-2.4z"/></svg><span><small lang="zh-Hant">在 Google Play 下載</small><small lang="en">Get it on</small><b>Google Play</b></span></a></div>
+      <ul class="chips">
+        <li><span lang="zh-Hant">2～6 歲</span><span lang="en">Ages 2–6</span></li>
+        <li><span lang="zh-Hant">中文／英文配音</span><span lang="en">English / Chinese</span></li>
+        <li><span lang="zh-Hant">無廣告</span><span lang="en">No ads</span></li>
+        <li><span lang="zh-Hant">不需註冊</span><span lang="en">No account</span></li>
+      </ul>
+    </div>
+    <div class="hero-phone">
+      <div class="phone">
+        <img data-shot="01_main" src="assets/screens/zh/01_main.jpg" alt="" width="598" height="1300">
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- ============ How it works ============ -->
+<section id="how">
+  <div class="wrap">
+    <p class="eyebrow"><span lang="zh-Hant">怎麼玩</span><span lang="en">How it works</span></p>
+    <h2><span lang="zh-Hant">聽故事 → 認單字 → 小測驗</span><span lang="en">Listen → Learn words → Quiz</span></h2>
+    <p class="section-lead">
+      <span lang="zh-Hant">每頁一個場景、一兩句話，節奏輕鬆，剛好符合幼兒的專注時間。</span>
+      <span lang="en">One scene and a sentence or two per page — a gentle pace that fits a young child’s attention span.</span>
+    </p>
+    <div class="steps">
+      <div class="step">
+        <div class="num">1</div>
+        <h3><span lang="zh-Hant">一按播放</span><span lang="en">Tap play</span></h3>
+        <p><span lang="zh-Hant">溫暖的配音陪孩子一頁一頁讀，就像一本會說故事的有聲書。</span><span lang="en">A warm narrator reads each page, like a book that tells its own story.</span></p>
+      </div>
+      <div class="step">
+        <div class="num">2</div>
+        <h3><span lang="zh-Hant">中英一鍵切換</span><span lang="en">English or Chinese</span></h3>
+        <p><span lang="zh-Hant">同一本繪本可以聽中文，也可以聽英文，親子共讀、學英文都適合。</span><span lang="en">Every book can be read aloud in English or Mandarin Chinese — great for learning a second language.</span></p>
+      </div>
+      <div class="step">
+        <div class="num">3</div>
+        <h3><span lang="zh-Hant">認識單字卡</span><span lang="en">Word cards</span></h3>
+        <p><span lang="zh-Hant">每本約 8～10 個生活單字，點一下就能聽發音，是孩子的第一套認知字卡。</span><span lang="en">About 8–10 everyday words per book. Tap a card to hear it — a first set of flashcards.</span></p>
+      </div>
+      <div class="step">
+        <div class="num">4</div>
+        <h3><span lang="zh-Hant">聽聽看，選一選</span><span lang="en">Listen and choose</span></h3>
+        <p><span lang="zh-Hant">看圖片、聽發音，選出正確答案，邊玩邊複習，記得更牢。</span><span lang="en">Look at the picture, listen, and pick the right word. Review while playing.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Screenshots ============ -->
+<section id="screens">
+  <div class="wrap">
+    <p class="eyebrow"><span lang="zh-Hant">App 畫面</span><span lang="en">Screenshots</span></p>
+    <h2><span lang="zh-Hant">簡單好按，孩子自己也會用</span><span lang="en">Simple enough for little hands</span></h2>
+    <div class="shots">
+      <figure>
+        <div class="phone"><img data-shot="01_main" src="assets/screens/zh/01_main.jpg" alt="故事書架 / Pick a story" width="598" height="1300" loading="lazy"></div>
+        <figcaption><span lang="zh-Hant">故事書架</span><span lang="en">Pick a story</span></figcaption>
+      </figure>
+      <figure>
+        <div class="phone"><img data-shot="02_intro" src="assets/screens/zh/02_intro.jpg" alt="故事介紹 / Story intro" width="598" height="1300" loading="lazy"></div>
+        <figcaption><span lang="zh-Hant">故事介紹</span><span lang="en">Story intro</span></figcaption>
+      </figure>
+      <figure>
+        <div class="phone"><img data-shot="03_play" src="assets/screens/zh/03_play.jpg" alt="一按播放 / Tap play" width="598" height="1300" loading="lazy"></div>
+        <figcaption><span lang="zh-Hant">一按播放</span><span lang="en">Tap play</span></figcaption>
+      </figure>
+      <figure>
+        <div class="phone"><img data-shot="04_keywords" src="assets/screens/zh/04_keywords.jpg" alt="單字卡 / Word cards" width="598" height="1300" loading="lazy"></div>
+        <figcaption><span lang="zh-Hant">單字卡</span><span lang="en">Word cards</span></figcaption>
+      </figure>
+      <figure>
+        <div class="phone"><img data-shot="05_test" src="assets/screens/zh/05_test.jpg" alt="聽力小測驗 / Listening quiz" width="598" height="1300" loading="lazy"></div>
+        <figcaption><span lang="zh-Hant">聽力小測驗</span><span lang="en">Listening quiz</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Stories ============ -->
+<section id="stories">
+  <div class="wrap">
+    <p class="eyebrow"><span lang="zh-Hant">故事書架</span><span lang="en">The bookshelf</span></p>
+    <h2><span lang="zh-Hant">15 個生活故事</span><span lang="en">15 everyday stories</span></h2>
+    <p class="section-lead">
+      <span lang="zh-Hant">每個故事都是「遇到問題 → 解決 → 開心結束」的簡單結構，陪孩子認識生活，也學會面對日常情境。3 本免費閱讀，其他故事組合買一次永久擁有。</span>
+      <span lang="en">Each story follows a simple shape — a problem, a solution, a happy ending — helping kids understand everyday situations. 3 stories are free; story packs are a one-time purchase you keep forever.</span>
+    </p>
+    <div class="stories">
+      <article class="story">
+        <img src="assets/covers/fire_cover.jpg" alt="火災 / The Fire" width="420" height="420" loading="lazy">
+        <div class="body">
+          <span class="tag free"><span lang="zh-Hant">免費</span><span lang="en">Free</span></span>
+          <h3><span lang="zh-Hant">火災</span><span lang="en">The Fire</span></h3>
+          <p><span lang="zh-Hant">小鎮上的房子冒煙起火了！阿姨趕快打 119，消防車和救護車嗚咿嗚咿開過來，消防員戴上頭盔、把水管接上消防栓，一起把火撲滅。</span><span lang="en">Smoke is coming out of a house in town! A lady quickly calls for help, and the fire truck and ambulance come racing over — wee-oo, wee-oo! The firefighters put on their helmets, connect the hose to the fire hydrant, and put out the fire together.</span></p>
+        </div>
+      </article>
+      <article class="story">
+        <img src="assets/covers/bear_doctor_cover.jpg" alt="小熊去看醫生 / Little Bear Goes to the Doctor" width="420" height="420" loading="lazy">
+        <div class="body">
+          <span class="tag free"><span lang="zh-Hant">免費</span><span lang="en">Free</span></span>
+          <h3><span lang="zh-Hant">小熊去看醫生</span><span lang="en">Little Bear Goes to the Doctor</span></h3>
+          <p><span lang="zh-Hant">小熊覺得頭好燙，媽媽用體溫計一量，發燒了！媽媽開汽車帶小熊到醫院，護士幫他量身高體重，醫生用聽診器聽聽心跳，再給小熊藥、貼上 OK繃。回家躺在床上好好休息，隔天又能開心出去玩囉！</span><span lang="en">Little Bear&#x27;s head feels so hot! Mommy checks with a thermometer — it&#x27;s a fever! Mommy drives Little Bear to the hospital. The nurse measures how tall and heavy he is, and the doctor listens to his heartbeat with a stethoscope, then gives him medicine and a bandage. After a good rest in bed, Little Bear is ready to play again the next day!</span></p>
+        </div>
+      </article>
+      <article class="story">
+        <img src="assets/covers/snow_day_cover.jpg" alt="下雪了 / A Snowy Day" width="420" height="420" loading="lazy">
+        <div class="body">
+          <span class="tag free"><span lang="zh-Hant">免費</span><span lang="en">Free</span></span>
+          <h3><span lang="zh-Hant">下雪了</span><span lang="en">A Snowy Day</span></h3>
+          <p><span lang="zh-Hant">早上拉開窗簾，外面白白的，下雪了！小狐狸穿上厚厚的外套、戴上手套、圍上長長的圍巾，和爸爸一起堆雪人，用紅蘿蔔當鼻子，再坐上雪橇咻～滑下山坡。小手冰冰了就回家，坐在暖暖的壁爐旁喝一杯熱可可。晚安，雪人！明天再一起玩！</span><span lang="en">Little Fox opens the curtains — everything is white. It&#x27;s snowing! She puts on her warm coat, gloves, and a long scarf, then builds a snowman with Daddy and gives him a carrot nose. Wheee! Down the hill they go on a sled. When her little hands get cold, they head home to sit by the warm fireplace with a cup of hot cocoa. Good night, Snowman! Let&#x27;s play again tomorrow!</span></p>
+        </div>
+      </article>
+      <article class="story">
+        <img src="assets/covers/supermarket_cover.jpg" alt="一起去超市 / Let&#x27;s Go to the Supermarket" width="420" height="420" loading="lazy">
+        <div class="body">
+          <span class="tag pack"><span lang="zh-Hant">故事組合 1</span><span lang="en">Story pack 1</span></span>
+          <h3><span lang="zh-Hant">一起去超市</span><span lang="en">Let&#x27;s Go to the Supermarket</span></h3>
+          <p><span lang="zh-Hant">冰箱空空的，媽媽畫好購物清單，小美推著購物車一起去超市！水果區買蘋果和香蕉，冷藏區拿牛奶和雞蛋，再挑一條香噴噴的麵包，最後到收銀台結帳、把東西放進袋子裡。回家把冰箱裝得滿滿的，晚餐好豐盛！</span><span lang="en">The fridge is empty! Mommy makes a shopping list, and Mei pushes the shopping cart to the supermarket. Apples and bananas from the fruit section, milk and eggs from the cold section, and a warm, yummy loaf of bread. Then it&#x27;s time to pay at the checkout and pack the bag. Back home, the fridge is full, and dinner is a feast!</span></p>
+        </div>
+      </article>
+      <article class="story">
+        <img src="assets/covers/farm_morning_cover.jpg" alt="農場的早晨 / Morning on the Farm" width="420" height="420" loading="lazy">
+        <div class="body">
+          <span class="tag pack"><span lang="zh-Hant">故事組合 1</span><span lang="en">Story pack 1</span></span>
+          <h3><span lang="zh-Hant">農場的早晨</span><span lang="en">Morning on the Farm</span></h3>
+          <p><span lang="zh-Hant">太陽公公出來了，公雞喔喔喔叫大家起床！農夫伯伯幫牛擠牛奶，在稻草窩裡撿雞下的蛋，看豬在泥巴裡滾來滾去、羊在草地上吃青草，再開著拖拉機噗噗噗去田裡工作。天黑了，動物們排好隊回到穀倉，大家晚安！</span><span lang="en">Here comes the sun! The rooster crows, &quot;Cock-a-doodle-doo!&quot; The farmer milks the cow, picks up eggs from the hen&#x27;s straw nest, watches the pig roll in the mud and the sheep munch on grass, then drives the tractor — chug, chug, chug — off to the field. When night falls, the animals line up and go back to the barn. Good night, everyone!</span></p>
+        </div>
+      </article>
+      <article class="story">
+        <img src="assets/covers/raining_day_cover.jpg" alt="下雨天 / Rainy Day" width="420" height="420" loading="lazy">
+        <div class="body">
+          <span class="tag pack"><span lang="zh-Hant">故事組合 1</span><span lang="en">Story pack 1</span></span>
+          <h3><span lang="zh-Hant">下雨天</span><span lang="en">Rainy Day</span></h3>
+          <p><span lang="zh-Hant">天空飄來好多烏雲，閃電一閃、轟隆隆打雷了！媽媽抱抱小明就不怕了。滴答滴答下雨囉，小明穿上雨衣和雨鞋、撐起雨傘去上學，路上踩水坑噗通噗通好好玩。雨停了，太陽公公出來，天上還出現一道漂亮的彩虹！</span><span lang="en">Dark clouds float across the sky. Flash! Boom! Lightning and thunder! A big hug from Mommy makes Ming feel safe. Drip, drop, it&#x27;s raining! Ming puts on his raincoat and rain boots, opens his umbrella, and splashes through puddles on the way to school. When the rain stops, the sun comes out, and a beautiful rainbow appears in the sky!</span></p>
+        </div>
+      </article>
+      <article class="story">
+        <img src="assets/covers/zoo_cover.jpg" alt="動物園大冒險 / Zoo Adventure" width="420" height="420" loading="lazy">
+        <div class="body">
+          <span class="tag pack"><span lang="zh-Hant">故事組合 2</span><span lang="en">Story pack 2</span></span>
+          <h3><span lang="zh-Hant">動物園大冒險</span><span lang="en">Zoo Adventure</span></h3>
+          <p><span lang="zh-Hant">小安和爸爸媽媽拿著門票去動物園！長頸鹿伸長脖子吃高高的樹葉，大象用長鼻子噴水，獅子吼～一聲好威風，猴子在樹上盪來盪去吃香蕉，企鵝搖搖擺擺噗通跳進水裡。回家路上，小安說：「我最喜歡大象！」</span><span lang="en">Annie, Mommy, and Daddy bring their tickets to the zoo! The giraffe stretches its long neck to eat leaves up high, the elephant sprays water with its long trunk, and the lion gives a mighty roar! The monkey swings in the tree and eats a banana, and the penguins waddle and splash into the water. On the way home, Annie says, &quot;I love the elephant best!&quot;</span></p>
+        </div>
+      </article>
+      <article class="story">
+        <img src="assets/covers/clean_face_cover.jpg" alt="刷牙洗澡好乾淨 / Bath Time and Brushing Teeth" width="420" height="420" loading="lazy">
+        <div class="body">
+          <span class="tag pack"><span lang="zh-Hant">故事組合 2</span><span lang="en">Story pack 2</span></span>
+          <h3><span lang="zh-Hant">刷牙洗澡好乾淨</span><span lang="en">Bath Time and Brushing Teeth</span></h3>
+          <p><span lang="zh-Hant">小兔玩了一整天，全身髒兮兮！媽媽打開水龍頭，嘩啦啦放滿浴缸，小兔用肥皂搓出好多泡泡，再用毛巾擦乾、穿上星星睡衣。接著拿起牙刷擠上一點點牙膏，刷刷刷、用杯子漱漱口，咕嚕咕嚕～呸！香香乾淨，抱著娃娃睡覺囉！</span><span lang="en">Little Bunny played all day and is all dirty! Mommy turns on the faucet and fills the bathtub. Little Bunny rubs the soap into lots of bubbles, dries off with a towel, and puts on star pajamas. Then a tiny bit of toothpaste on the toothbrush — brush, brush, brush! Rinse with a cup — gurgle, gurgle... spit! All clean and fresh, Little Bunny hugs a doll and goes to sleep!</span></p>
+        </div>
+      </article>
+      <article class="story">
+        <img src="assets/covers/traffic_safety_cover.jpg" alt="過馬路要小心 / Be Careful Crossing the Street" width="420" height="420" loading="lazy">
+        <div class="body">
+          <span class="tag pack"><span lang="zh-Hant">故事組合 2</span><span lang="en">Story pack 2</span></span>
+          <h3><span lang="zh-Hant">過馬路要小心</span><span lang="en">Be Careful Crossing the Street</span></h3>
+          <p><span lang="zh-Hant">小狗和爸爸手牽手要去公園！馬路上有汽車、公車和噗噗噗的機車。看到紅綠燈亮紅燈，要停下來等一等；綠燈亮了，左看看、右看看，走在白白的斑馬線上。警察叔叔指揮交通，小狗安全走到人行道上，爸爸誇他：「你過馬路好小心，真棒！」</span><span lang="en">Little Puppy and Daddy hold hands on the way to the park! The street is busy with cars, a bus, and a putt-putt-putt scooter. When the traffic light is red, we stop and wait. When it turns green, look left, look right, and walk on the white crosswalk. The police officer directs traffic, and Little Puppy makes it safely to the sidewalk. Daddy says, &quot;You were so careful crossing the street. Great job!&quot;</span></p>
+        </div>
+      </article>
+      <article class="story">
+        <img src="assets/covers/lost_police_help_cover.jpg" alt="迷路了，警察來幫忙 / Lost? The Police Can Help!" width="420" height="420" loading="lazy">
+        <div class="body">
+          <span class="tag pack"><span lang="zh-Hant">故事組合 3</span><span lang="en">Story pack 3</span></span>
+          <h3><span lang="zh-Hant">迷路了，警察來幫忙</span><span lang="en">Lost? The Police Can Help!</span></h3>
+          <p><span lang="zh-Hant">小兔和媽媽去公園放風箏，風箏飛走了，小兔追呀追，回頭一看——媽媽不見了！小兔記得要站在原地不要亂跑。警車停下來，警察叔叔看看背包上的名牌，用對講機聯絡大家，再帶小兔到警察局等媽媽。媽媽來了！警察叔叔還送小兔一個金色的徽章。</span><span lang="en">Little Bunny and Mommy fly a kite at the park. Oh no — the kite flies away! Little Bunny runs after it, and now he can&#x27;t find Mommy! He remembers to stay right where he is. A police car stops, and the kind police officer checks the name tag on his backpack, calls for help on his walkie-talkie, and takes Little Bunny to the police station to wait. Here comes Mommy! And the officer gives Little Bunny a shiny gold badge.</span></p>
+        </div>
+      </article>
+      <article class="story">
+        <img src="assets/covers/garbage_truck_cover.jpg" alt="垃圾車來了 / Here Comes the Garbage Truck!" width="420" height="420" loading="lazy">
+        <div class="body">
+          <span class="tag pack"><span lang="zh-Hant">故事組合 3</span><span lang="en">Story pack 3</span></span>
+          <h3><span lang="zh-Hant">垃圾車來了</span><span lang="en">Here Comes the Garbage Truck!</span></h3>
+          <p><span lang="zh-Hant">吃完晚餐，垃圾桶滿出來了！小豬是爸爸的小幫手，把垃圾袋綁好，再把寶特瓶和紙箱放進回收箱。叮叮咚咚～音樂響了，垃圾車來了！清潔隊員阿姨幫忙把垃圾丟上車，後面的回收車把瓶子和紙箱載走。家裡和街道都乾乾淨淨，謝謝清潔隊員！</span><span lang="en">After dinner, the trash can is too full! Little Piggy is Daddy&#x27;s big helper. She ties up the trash bag and puts the plastic bottle and cardboard box into the recycling bin. Ding-ding, dong-dong — here comes the garbage truck! The garbage collector tosses the trash bag in, and the recycling truck takes the bottle and box away. Our home and street are all clean. Thank you, garbage collectors!</span></p>
+        </div>
+      </article>
+      <article class="story">
+        <img src="assets/covers/sea_day_cover.jpg" alt="海邊玩沙 / A Day at the Beach" width="420" height="420" loading="lazy">
+        <div class="body">
+          <span class="tag pack"><span lang="zh-Hant">故事組合 3</span><span lang="en">Story pack 3</span></span>
+          <h3><span lang="zh-Hant">海邊玩沙</span><span lang="en">A Day at the Beach</span></h3>
+          <p><span lang="zh-Hant">夏天到了，小浣熊和爸爸媽媽一起去海邊！擦上防曬乳、戴上太陽眼鏡，用鏟子和水桶堆出大大的沙堡，在沙灘上撿到亮晶晶的貝殼，看紅紅的螃蟹橫著走路，遠遠的海上還有一艘船嘟嘟開過去。太陽下山了，今天好開心！</span><span lang="en">Summer is here, and Little Raccoon goes to the beach with Mommy and Daddy! He puts on sunscreen and sunglasses, builds a big sandcastle with his shovel and bucket, finds shiny seashells on the sand, watches a little red crab walk sideways, and spots a boat sailing far out at sea. As the sun goes down, it&#x27;s been such a happy day!</span></p>
+        </div>
+      </article>
+      <article class="story">
+        <img src="assets/covers/morning_breakfast_cover.jpg" alt="早安！吃早餐 / Good Morning, Breakfast!" width="420" height="420" loading="lazy">
+        <div class="body">
+          <span class="tag pack"><span lang="zh-Hant">故事組合 4</span><span lang="en">Story pack 4</span></span>
+          <h3><span lang="zh-Hant">早安！吃早餐</span><span lang="en">Good Morning, Breakfast!</span></h3>
+          <p><span lang="zh-Hant">鈴鈴鈴～鬧鐘響了，小雞起床囉！爸爸用平底鍋煎出香香的荷包蛋，媽媽把吐司放進烤麵包機，叮！吐司跳起來了。小雞自己倒一杯柳橙汁，拿起湯匙吃碗裡的玉米片，吃得飽飽的，揹上書包準備去上學！</span><span lang="en">Ring, ring! The alarm clock wakes Little Chick up! Daddy fries an egg in the frying pan, and Mommy puts toast in the toaster — ding! Up it pops. Little Chick pours his own orange juice and eats cereal from his bowl with a spoon. All full, he puts on his backpack and gets ready for school!</span></p>
+        </div>
+      </article>
+      <article class="story">
+        <img src="assets/covers/go_school_cover.jpg" alt="上學去 / Off to School" width="420" height="420" loading="lazy">
+        <div class="body">
+          <span class="tag pack"><span lang="zh-Hant">故事組合 4</span><span lang="en">Story pack 4</span></span>
+          <h3><span lang="zh-Hant">上學去</span><span lang="en">Off to School</span></h3>
+          <p><span lang="zh-Hant">今天是小雞第一天上幼兒園，有一點點緊張。揹上書包、坐上黃色的娃娃車，羊老師在門口笑咪咪說早安。小雞用蠟筆在圖畫紙上畫畫，到操場溜滑梯、盪鞦韆，午睡蓋上軟軟的棉被。放學媽媽真的來接了，小雞說：「明天還要來上學！」</span><span lang="en">It&#x27;s Little Chick&#x27;s first day of school, and he&#x27;s a little bit scared. He puts on his backpack and rides the yellow school bus, and the teacher greets him with a big smile. He draws with crayons on paper, plays on the slide and the swing, and naps under a soft blanket. When Mommy comes to pick him up, just like she promised, Little Chick says, &quot;I want to come back tomorrow!&quot;</span></p>
+        </div>
+      </article>
+      <article class="story">
+        <img src="assets/covers/sea_adventure_cover.jpg" alt="海底大探險 / Under the Sea Adventure" width="420" height="420" loading="lazy">
+        <div class="body">
+          <span class="tag pack"><span lang="zh-Hant">故事組合 4</span><span lang="en">Story pack 4</span></span>
+          <h3><span lang="zh-Hant">海底大探險</span><span lang="en">Under the Sea Adventure</span></h3>
+          <p><span lang="zh-Hant">小海龜第一次自己游進大海，要去沉船旁邊找奶奶！一大群小魚幫他加油，章魚伸出八隻腳指路，遇到會螫人的水母要小心繞過去。游累了，大鯨魚載他一程，還看到漂亮的珊瑚和五隻手的海星。終於找到奶奶了，小海龜好勇敢！</span><span lang="en">Little Turtle swims into the big sea by himself for the first time to find Grandma by the old shipwreck! A school of fish cheers him on, an octopus points the way with its eight arms, and he carefully swims around a stinging jellyfish. When he gets tired, a big whale gives him a ride, and he sees colorful coral and a five-armed starfish. At last he finds Grandma — what a brave little turtle!</span></p>
+        </div>
+      </article>
+    </div>
+    <p class="more"><span lang="zh-Hant">更多主題陸續新增中！</span><span lang="en">More stories are on the way!</span></p>
+  </div>
+</section>
+
+<!-- ============ Parents ============ -->
+<section id="parents" class="parents">
+  <div class="wrap">
+    <p class="eyebrow"><span lang="zh-Hant">給家長</span><span lang="en">For parents</span></p>
+    <h2><span lang="zh-Hant">安心交給孩子的設計</span><span lang="en">Designed for peace of mind</span></h2>
+    <p class="section-lead">
+      <span lang="zh-Hant">適合在家親子共讀、睡前說故事、外出等待時，或讓孩子自己聽故事。</span>
+      <span lang="en">Perfect for reading together, bedtime stories, waiting rooms, or letting your child listen on their own.</span>
+    </p>
+    <div class="trust">
+      <div>
+        <div class="icon" aria-hidden="true">🚫</div>
+        <h3><span lang="zh-Hant">沒有廣告</span><span lang="en">No ads</span></h3>
+        <p><span lang="zh-Hant">沒有廣告、沒有追蹤或分析工具，孩子可以專心看故事。</span><span lang="en">No ads and no tracking or analytics — kids can focus on the story.</span></p>
+      </div>
+      <div>
+        <div class="icon" aria-hidden="true">🔒</div>
+        <h3><span lang="zh-Hant">家長驗證</span><span lang="en">Parental gate</span></h3>
+        <p><span lang="zh-Hant">購買、設定與離開 App 的功能前都有家長驗證，避免孩子誤觸。</span><span lang="en">Purchases, settings and links out of the app sit behind a parental gate.</span></p>
+      </div>
+      <div>
+        <div class="icon" aria-hidden="true">🙈</div>
+        <h3><span lang="zh-Hant">不需註冊</span><span lang="en">No account</span></h3>
+        <p><span lang="zh-Hant">不用帳號、不蒐集個人資料，不使用麥克風、相機或位置。</span><span lang="en">No sign-up and no personal data. No microphone, camera or location.</span></p>
+      </div>
+    </div>
+    <p class="note">
+      <span lang="zh-Hant">換手機或重新安裝後，按「恢復購買」即可找回已購買的故事。詳情請見<a href="privacy.html">隱私權政策</a>。</span>
+      <span lang="en">Switched phones or reinstalled? Tap “Restore Purchases” to get your stories back. See our <a href="privacy.html">privacy policy</a> for details.</span>
+    </p>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="cta">
+  <div class="wrap">
+    <img src="assets/icon.png" alt="" width="110" height="110">
+    <h2><span lang="zh-Hant">陪孩子從一本本繪本開始，認識這個世界</span><span lang="en">Discover the world, one picture book at a time</span></h2>
+    <div class="stores"><a class="store" href="https://apps.apple.com/app/id6826579147" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.97-3.46-1.07-1.57-2.74-1.78-3.33-1.8-1.42-.14-2.77.83-3.49.83-.72 0-1.83-.81-3.01-.79-1.55.02-2.98.9-3.78 2.29-1.61 2.8-.41 6.94 1.16 9.21.77 1.11 1.68 2.36 2.88 2.31 1.16-.05 1.6-.75 3-.75s1.79.75 3.01.73c1.25-.02 2.04-1.13 2.8-2.25.88-1.29 1.24-2.54 1.26-2.6-.03-.01-2.42-.93-2.47-3.71zM14.07 5.85c.64-.77 1.07-1.85.95-2.92-.92.04-2.03.61-2.69 1.38-.59.68-1.11 1.77-.97 2.82 1.02.08 2.07-.52 2.71-1.28z"/></svg><span><small lang="zh-Hant">在 App Store 下載</small><small lang="en">Download on the</small><b>App Store</b></span></a><a class="store" href="https://play.google.com/store/apps/details?id=com.cityforfun.kidobuuk" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 2.2c-.3.3-.4.7-.4 1.2v17.2c0 .5.1.9.4 1.2l9.6-9.8L3.6 2.2zm10.9 8.5 2.8-2.9L5.4 1.1c-.4-.2-.8-.3-1.1-.2l10.2 9.8zm0 2.6L4.3 23.1c.3.1.7 0 1.1-.2l11.9-6.7-2.8-2.9zm6.2-3.3-2.7-1.5-3.1 3.2 3.1 3.2 2.7-1.5c.9-.5.9-1.9 0-2.4z"/></svg><span><small lang="zh-Hant">在 Google Play 下載</small><small lang="en">Get it on</small><b>Google Play</b></span></a></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 CityFun · KidoBuuk</span>
+    <span>
+      <a href="privacy.html"><span lang="zh-Hant">隱私權政策</span><span lang="en">Privacy Policy</span></a>
+      &nbsp;·&nbsp;
+      <a href="mailto:stonegray1@gmail.com"><span lang="zh-Hant">聯絡我們</span><span lang="en">Contact</span></a>
+    </span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var root = document.documentElement;
+  var buttons = document.querySelectorAll('.lang-switch button');
+  function setLang(lang) {
+    root.setAttribute('data-lang', lang);
+    root.setAttribute('lang', lang === 'en' ? 'en' : 'zh-Hant');
+    buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.lang === lang)); });
+    document.querySelectorAll('img[data-shot]').forEach(function (img) {
+      img.src = 'assets/screens/' + lang + '/' + img.dataset.shot + '.jpg';
+    });
+    document.title = lang === 'en'
+      ? 'KidoBuuk: Kids Audio Storybook — English & Chinese'
+      : 'KidoBuuk 兒童有聲繪本：中英雙語故事 | Kids Audio Storybook';
+    try { localStorage.setItem('kidobuuk-lang', lang); } catch (e) {}
+  }
+  buttons.forEach(function (b) { b.addEventListener('click', function () { setLang(b.dataset.lang); }); });
+  var q = new URLSearchParams(location.search).get('lang');
+  var saved = null;
+  try { saved = localStorage.getItem('kidobuuk-lang'); } catch (e) {}
+  var nav = (navigator.language || '').toLowerCase().indexOf('zh') === 0 ? 'zh' : 'en';
+  setLang(q === 'en' || q === 'zh' ? q : (saved || nav));
+})();
+</script>
+</body>
+</html>
